@@ -27,7 +27,7 @@ FROM eclipse-temurin:25
 WORKDIR /app
 
 #Copy the built JAR from build
-COPY target/*.jar app.jar
+COPY --from=build /app/target/*.jar app.jar
 
 EXPOSE 8080
 
