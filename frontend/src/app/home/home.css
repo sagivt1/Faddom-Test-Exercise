@@ -1,0 +1,100 @@
+:host {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    min-height: 100vh;
+    background-color: #f3f4f6; 
+    font-family: 'Arial';
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+}
+
+.input-container  {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 6px; 
+}
+
+label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #374151; 
+    text-align: left; 
+}
+
+input {
+    width: 100%; 
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #1f2937;
+    transition: all 0.2s ease;
+    box-sizing: border-box; 
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6; 
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.date-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.date-row .input-group {
+    width: 100%; 
+}
+
+.error-msg {
+    color: #ef4444; 
+    font-size: 0.8rem;
+    margin-top: 2px;
+    text-align: left;
+}
+
+button {
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  background-color: #2563eb;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+button:hover {
+  letter-spacing: 3px;
+  background-color: #1d4ed8;
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+button:active {
+  letter-spacing: 3px;
+  background-color: hwb(251 6% 34%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(46, 19, 218) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}

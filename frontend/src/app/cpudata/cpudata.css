@@ -1,0 +1,98 @@
+.res-container {
+    background-color: #ffffff;
+    max-width: 900px;
+    margin: 30px auto; 
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1 {
+    color: #111827; 
+    margin: 0 0 10px 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.ip-add {
+    color: #2563eb; 
+    font-weight: 600;
+    margin: 0 0 30px 0;
+    font-size: 1.25rem;
+}
+
+.stats-grid {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    justify-content: center;
+    background-color: #f9fafb; 
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #f3f4f6;
+    margin-bottom: 30px;
+    flex-wrap: wrap; 
+}
+
+.stat-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 120px;
+}
+
+.label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #6b7280; 
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+}
+
+.value {
+    font-size: 1.1rem;
+    color: #1f2937;
+    font-weight: 500;
+}
+
+.chart {
+    width: 100%;
+    height: 400px; 
+    position: relative;
+    margin-bottom: 30px;
+}
+
+button {
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  background-color: #2563eb;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+button:hover {
+  letter-spacing: 3px;
+  background-color: #1d4ed8;
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+button:active {
+  letter-spacing: 3px;
+  background-color: hwb(251 6% 34%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(46, 19, 218) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}

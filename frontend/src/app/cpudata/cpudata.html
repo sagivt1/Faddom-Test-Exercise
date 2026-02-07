@@ -1,0 +1,35 @@
+<div class="res-container">
+
+  <h1> CPU Data Usage</h1>
+
+  <h2 class="ip-add">Ip Address: {{ data()?.ip }}</h2>
+
+  <div class="time-row">
+
+    <div class="time-box">
+      <span class="label"> Start Time </span>
+      <span class="value"> {{ data()?.start | date:'medium'}} </span>
+    </div>
+
+    <div class="time-box">
+      <span class="label"> End Time </span>
+      <span class="value"> {{ data()?.end | date:'medium'}} </span>
+    </div>
+
+  </div>
+
+  
+  <div class="int-box">
+      <span class="label"> Interval(Minutes): </span>
+      <span class="value"> {{ intervalInMinutes() }} </span>
+  </div>
+
+  @if (data()) {
+    <div class="chart">
+      <app-cpuchart [dataPoints]="data()!.dataPoints"></app-cpuchart>
+    </div>
+  }
+
+
+  <button (click)="goBack()" class="button">Back to Search</button>
+</div>

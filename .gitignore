@@ -1,0 +1,15 @@
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Security
+.env
+
+# Keep template
+! .env.example
