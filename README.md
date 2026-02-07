@@ -27,6 +27,12 @@ This project visualizes real-time CPU usage of AWS EC2 instances from AWS CloudW
 ---
 
 ## Prerequisites
+### For docker
+**Docker Desktop** (Optional, for containerized run)
+  [Download Docker Desktop](https://www.docker.com/products/docker-desktop/)
+  (Required if you want to run with one command.)
+
+### **For Local**
 
 To run this project locally without Docker, ensure you have the following installed:
 
@@ -40,11 +46,9 @@ To run this project locally without Docker, ensure you have the following instal
 3.  **AWS Configuration**
     * You need valid AWS credentials to access EC2 and CloudWatch.
     * [Guide: Setting up AWS Credentials](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html)
-### For docker
 
-**Docker Desktop** (Optional, for containerized run)
-  [Download Docker Desktop](https://www.docker.com/products/docker-desktop/)
-  (Required if you want to run with one command.)
+
+
 
 ## AWS Configuration (Required)
 
